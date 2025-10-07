@@ -1,0 +1,7 @@
+{
+	"id": "e.g., 3f29f9b2-1c4b-4b8e-9b2e-1c4b4b8e9b2e",
+	"title": "Inception",
+	"year": "2019",
+	"video": "https://stanetflixdiodev001.blob.core.windows.net/video/0001.mp4"
+	"thumb": "https://exemple.com/inception.jpg"
+}
